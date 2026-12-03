@@ -1,0 +1,7 @@
+// Section copy. Service names, taglines and summaries come from `services` (entities/service).
+export const showcaseContent = {
+  eyebrow: "Services",
+  title: "What we build, install and maintain.",
+  lede: "Open any discipline for its scope of work, delivery process and frequently asked questions.",
+  allServices: "All services",
+} as const;
